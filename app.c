@@ -7,8 +7,18 @@ void greetUser() {
     printf("Hello, %s!\n", name);
 }
 
-int main() {
-    printf("Welcome to DevOps C App\n");
-    greetUser();
-    return 0;
+int choice;
+printf("1. Greet\n2. Exit\n");
+printf("Enter choice: ");
+scanf("%d", &choice);
+
+switch(choice) {
+    case 1:
+        greetUser();
+        break;
+    case 2:
+        printf("Goodbye!\n");
+        break;
+    default:
+        printf("Invalid choice\n");
 }
